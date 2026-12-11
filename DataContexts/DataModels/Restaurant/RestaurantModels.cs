@@ -1,5 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 using Eato.Api.DataContexts.DataModels.Common;
+using Eato.Api.DataContexts.DataModels.Menu;
 using Eato.Api.DataContexts.DataModels.SystemManagement;
 using UserEntity = global::User;
 
@@ -47,6 +48,7 @@ public class Restaurant : IAuditableEntity
     public ICollection<RestaurantDocument> Documents { get; set; } = new List<RestaurantDocument>();
     public ICollection<RestaurantApproval> Approvals { get; set; } = new List<RestaurantApproval>();
     public ICollection<RestaurantBankAccount> BankAccounts { get; set; } = new List<RestaurantBankAccount>();
+    public ICollection<MenuItem> MenuItems { get; set; } = new List<MenuItem>();
 }
 
 //restaurent Owner can assign new User as thire temp manager or give access to mange data or organise
